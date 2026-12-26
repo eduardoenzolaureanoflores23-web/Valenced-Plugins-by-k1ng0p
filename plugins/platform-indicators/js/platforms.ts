@@ -113,7 +113,7 @@ const DotAssetNames: Record<string, string[]> = {
 	vr: ['StatusVROnline', ...AssetNames.vr],
 }
 
-const DotPriority = ['desktop', 'mobile', 'web', 'embedded', 'vr']
+const DotPriority = ['mobile', 'desktop', 'web', 'embedded', 'vr']
 
 const FallbackAspect: Record<string, number> = {
 	mobile: 0.62,
